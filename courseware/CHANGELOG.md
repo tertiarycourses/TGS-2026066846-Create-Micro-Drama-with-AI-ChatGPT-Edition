@@ -1,5 +1,11 @@
 # Changelog: Create Micro Drama with AI · ChatGPT Edition (TGS-2026066846)
 
+## ChatGPT Edition v1.1 · 25 December 2026
+- Topic 4, slide 141: the drawn character sheet is replaced by the LahLah Drama screen with two finished sheets, Rachel Seah and Marcus Thio (The Last Cup). The three panels are numbered to match the notes.
+- Topic 4, slide 142: the props and places cards are replaced by the LahLah Drama Locations screen (lobby, boardroom, coffee stall, pantry) with four rules beside it. The detail moves to the Learner Guide and the speaker notes.
+- Topic 5: the four sound layers sit beside the LahLah Video Audio and Mixer screen, and the cinematic effects beside its Effects screen, with the real button names (Slow zoom, Freeze frame, Noir, Flash).
+- Slide numbers, labs and assessment papers (v2.0) are unchanged. LP, LG, FG and AP carry the new version.
+
 ## ChatGPT Edition v1.0 · 24 December 2026
 Built from the main edition v3.0. Same learning outcomes, topics, timings, labs and assessment papers (v2.0). ChatGPT with GPT-6.3 Astra replaces Claude and Higgsfield.
 - The path is LahLah Drama (plan) → ChatGPT (pictures, moves, sounds) → LahLah Drama (add the clips) → LahLah Video (voices, edit) → MP4, YouTube, TikTok or Instagram.
