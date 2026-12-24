@@ -1,0 +1,19 @@
+REFERENCE ASSETS FROM THE TRAINER'S CHATGPT TEST (24 Dec 2026; use them if you reach your usage limit)
+Fictional training data: Ondeh Days, The Kueh Heiress, every person and every number are invented for this course.
+
+In labs/trainer-reference/chatgpt-test/ (made with GPT-6.3 Astra in Codex, saved as JPG):
+MeiLinSheet.jpg            character sheet: front without the head, back, face close-up (accepted first time)
+TinSheet.jpg               prop sheet: six views of the tin, one empty slot in view 3 (accepted; the cards look thick)
+ShopNight.jpg              the empty shop at night, three-quarter view, vertical 9:16 (accepted)
+shot-01-v1.jpg             Shot 1 v1, nothing attached: a different tin, brown sleeves, handwriting
+shot-01-v2.jpg             Shot 1 v2, tin attached: the right tin, still brown sleeves
+shot-01-v3.jpg             Shot 1 v3, sleeves and watch described (accepted)
+shot-04-v1.jpg             Shot 4, Darren with a blank paper; no character sheet for him (accepted)
+shot-06-v1.jpg             Shot 6 v1, three sheets attached: everything matches, but the tin is empty
+shot-06-v2.jpg             Shot 6 v2, the state of the tin named (accepted)
+ep01-shot-01.mp4, ep01-shot-04.mp4, ep01-shot-06.mp4    the accepted stills, moved with code (5 s each, silent)
+room-tone.m4a, lid-scrape.wav                           the two sounds made with code
+rough-cut.mp4              Shot 1 + Shot 4 + Shot 6 + captions + freeze and end card (11.5 s). Find the continuity error.
+cover-9x16.jpg             the cover with the title
+Voices: none in this folder. The class records them in LahLah Video.
+Built in the editor: the 1978 photograph push-in (shot 3), the sale notice (shot 5), the phone waveform (shot 7), the end card.
