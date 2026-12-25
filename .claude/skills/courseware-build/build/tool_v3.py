@@ -56,3 +56,12 @@ TOOL["lab4_start"] = dict(
  body="In LahLah Drama open Prompts and press Rebuild from the shot list. Read the draft for each shot. Then press Export, choose ChatGPT in step 2, press Save the ChatGPT ZIP and unzip it. "
       "BRIEF.md holds the whole series: every shot with its prompt, the pictures it needs and its file name. It also says which pictures are not drawn yet: you make those next.",
  expect="A folder with START-HERE.txt and BRIEF.md, and one prompt for every shot marked 'generate'. Compare the Shot 1 prompt with the one in the step below: which lines are the same?")
+
+# --- version 4 (three topics) ---
+TOOL["tools_short"].update({3: 'ChatGPT for the pictures · LahLah Drama · a spreadsheet', 4: "ChatGPT for shots, moves and sounds · LahLah Drama's pack · a spreadsheet"})
+TOOL.update(lab3_tools='LahLah Drama for the script, shots, prompts and pack · ChatGPT with GPT-6.3 Astra to draft the script and draw the sheets (the chatgpt-reference-sheets skill does the same steps) · a spreadsheet',
+ lab3_signin="Sign in to ChatGPT and choose GPT-6.3 Astra (Plus, Pro, Business, Enterprise or Edu plan). Start one chat called Kueh Heiress and draw every sheet in it: tomorrow you film in the same chat. This lab uses 3 or 4 pictures. No such plan? Pair with a neighbour, or use the trainer's test assets.",
+ lab4_signin='Open your ChatGPT chat Kueh Heiress, the one that holds your sheets, and check it still says GPT-6.3 Astra. This lab uses about 4 to 6 pictures.',
+ lab4_scenario='Your Pre-Production Pack is locked. Today ChatGPT films it: a still first, then a move made with code. You attach the character set and the location set, paste one prompt per shot, judge each picture against its row, change one thing and log it. Your class records the voices.',
+ lab4_start=dict(body='In LahLah Drama open Film the shots, under 2 Production. Choose ChatGPT, press Download everything for ChatGPT and unzip the file. BRIEF.md holds the whole series: every shot with its prompt, the pictures it needs and its file name. The pictures sit in character-set and location-set. Put TinSheet in the same folder.',
+  expect='One folder with the brief, the character set and the location set. No shot says a picture is missing. If one does, go back to that shot before you draw it.'))

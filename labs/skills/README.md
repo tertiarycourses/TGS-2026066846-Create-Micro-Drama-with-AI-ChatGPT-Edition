@@ -7,7 +7,7 @@ Nine skills that carry the course method into ChatGPT: write the story, build th
 | `micro-drama-showrunner` | Runs the show: the show folder, the continuity notes, "make episode N", and two hard stops (storyboard review, clip list approval) | all |
 | `micro-drama-story` | Logline, tropes, three characters with a signature detail and a voice card, the six-episode arc, hook / context / escalation / cliffhanger, the five story rules check | Lab 2, Lab 3 |
 | `chatgpt-storyboard` | The nine-column shot list, camera angles and moves, one sketch per shot, review before any clip | Lab 3 |
-| `chatgpt-reference-sheets` | Character sheets (front with the head left out, back, face close-up on grey), looks, prop sheets with numbered states, empty location plates | Lab 4 |
+| `chatgpt-reference-sheets` | Character sheets (front with the head left out, back, face close-up on grey), looks, prop sheets with numbered states, empty location plates | Lab 3 |
 | `chatgpt-shots` | Five-part prompts, a still first, one change per version, then a move made with code; the Prompt Log | Lab 4 |
 | `chatgpt-voice-direction` | A direction for every line, recorded by people in LahLah Video; room tone and effects made with code | Lab 4 |
 | `micro-drama-edit` | LahLah Video, CapCut, or a rough cut with code; freeze-frame cliffhanger, name cards, captions above the buttons, white-flash flashbacks, music under the voices | Lab 5 |

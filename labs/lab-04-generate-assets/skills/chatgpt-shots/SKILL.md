@@ -29,12 +29,12 @@ A look held too long, hands at rest on a tin, a paper held out, an empty room. I
 Always the five course parts in this order, then the extra lines. The Prompt Log checker looks for SHOT TYPE, SUBJECT, ACTION, LIGHTING, STYLE and "9:16" in every video prompt. Full format: `references/shot-prompt-format.md`.
 
 ```text
-Attach ShopNight, MeiLinSheet and TinSheet as Images 1, 2 and 3. Draw one picture, save it as shot-06-v1.png.
-REFERENCES: Image 1 is the empty shop, Image 2 is the woman, Image 3 is the tin.
+Attach MeiLinSheet, ShopNight and TinSheet as Images 1, 2 and 3. Draw one picture, save it as shot-06-v1.png.
+REFERENCES: Image 1 is the woman, Image 2 is the empty shop, Image 3 is the tin.
 SHOT TYPE: close-up, vertical 9:16, face in the upper third of the frame.
-SUBJECT: the same woman as Image 2: low ponytail, pale blue office shirt with rolled sleeves, thin silver watch on the left wrist.
+SUBJECT: the same woman as Image 1: low ponytail, pale blue office shirt with rolled sleeves, thin silver watch on the left wrist.
 ACTION: she looks down at the open tin on the counter, in the state shown in view 3 of Image 3: five blank cream cards standing in a row with one empty slot.
-LIGHTING: warm tungsten key from above right, teal fill from the street, the shop from Image 1.
+LIGHTING: warm tungsten key from above right, teal fill from the street, the shop from Image 2.
 STYLE: [paste look.md]; photorealistic drama, shallow depth of field, 35mm film grain.
 CAST: Mei Lin, and nobody else.
 AVOID: a second person, a change of outfit or hairstyle, lettering or labels on any object, readable text, looking into the lens.
@@ -72,7 +72,7 @@ Look at the first, middle and last frame. Tell me what moves and what does not.
 
 ## 6. Hand-off
 
-Name each clip by its episode and shot: `ep01-shot-01.mp4`. In LahLah Drama press Export, step 3, Choose clips, and set Made with to ChatGPT. Working without LahLah Drama? Write `lahlah-edit.json` (schema in `references/lahlah-edit-schema.md`).
+Name each clip by its episode and shot: `ep01-shot-01.mp4`. In LahLah Drama open Film the shots, step 3, Choose clips, and set Made with to ChatGPT. Working without LahLah Drama? Write `lahlah-edit.json` (schema in `references/lahlah-edit-schema.md`).
 
 ## Stops
 

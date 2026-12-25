@@ -7,7 +7,7 @@
 - ACTION. yes (course). ONE action, caught at its strongest moment. Name the state of any prop: "in the state shown in view 3 of Image 3".
 - LIGHTING. yes (course). Key source, direction, colour. Same as the location plate.
 - STYLE. yes (course). The look.md sentence, lens, grain.
-- REFERENCES. when attaching. "Image 1 is the empty shop, Image 2 is the woman, Image 3 is the tin".
+- REFERENCES. when attaching. "Image 1 is the woman, Image 2 is the empty shop, Image 3 is the tin".
 - CAST. when people appear. Every person in the frame, then "and nobody else".
 - AVOID. optional. Readable text, a second person, outfit change, looking into the lens.
 - MOVE. after you accept the still. Length, size, push-in from 100% to 104-112%, flicker, dust, grain.
